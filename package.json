@@ -1,0 +1,16 @@
+{
+  "name": "github2",
+  "version": "1.0.0",
+  "description": "CI Demo",
+  "main": "server.js",
+  "scripts": {
+    "test": "node test.js",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "Zobiya",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
